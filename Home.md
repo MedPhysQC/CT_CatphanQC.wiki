@@ -1,17 +1,17 @@
-Welcome to the CT_CatphanQC wiki!
+# # Welcome to the CT_CatphanQC wiki!
 
-Summary
+# Summary
 This module analyses (conebeam) CT images with a Catphan 500 or 600 phantom. 
 The results of the QC are strongly dependent on the acquisition protocol used.
 
-Status
+# Status
 Released. The code needs a cleanup.
 
-Dependencies
+# Dependencies
 Packages (apt/yum)
 None
 
-Packages (pip)
+### Packages (pip)
 pylinac
 pillow
 numpy
