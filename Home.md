@@ -3,6 +3,10 @@
 # Summary
 This module analyses (conebeam) CT images with a Catphan 500 or 600 phantom. 
 The results of the QC are strongly dependent on the acquisition protocol used.
+The code provided is a wrapper for the Catphan analysis code of the pylinac code:
+[pylinac](https://pylinac.readthedocs.io/en/stable/cbct_docs.html)
+
+
 
 # Status
 Released. The code needs a cleanup.
